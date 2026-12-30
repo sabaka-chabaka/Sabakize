@@ -5,4 +5,37 @@
     <Folder Name="/tests/">
         <Project Path="tests/Sabakize.Tests/Sabakize.Tests.csproj" />
     </Folder>
+
+    <Folder Name="/tests/Fixtures/CleanLayers/">
+        <File Path="tests/Fixtures/CleanLayers/CleanLayers.slnx" />
+        <Project Path="tests/Fixtures/CleanLayers/Domain/CleanLayers.Domain.csproj">
+            <Build Project="false" />
+        </Project>
+        <Project Path="tests/Fixtures/CleanLayers/Infrastructure/CleanLayers.Infrastructure.csproj">
+            <Build Project="false" />
+        </Project>
+    </Folder>
+
+    <Folder Name="/tests/Fixtures/LayerViolation/">
+        <File Path="tests/Fixtures/LayerViolation/LayerViolation.slnx" />
+        <Project Path="tests/Fixtures/LayerViolation/Domain/LayerViolation.Domain.csproj">
+            <Build Project="false" />
+        </Project>
+        <Project Path="tests/Fixtures/LayerViolation/Infrastructure/LayerViolation.Infrastructure.csproj">
+            <Build Project="false" />
+        </Project>
+    </Folder>
+
+    <Folder Name="/tests/Fixtures/TransitiveLayerViolation/">
+        <File Path="tests/Fixtures/TransitiveLayerViolation/TransitiveLayerViolation.slnx" />
+        <Project Path="tests/Fixtures/TransitiveLayerViolation/Common/TransitiveLayerViolation.Common.csproj">
+            <Build Project="false" />
+        </Project>
+        <Project Path="tests/Fixtures/TransitiveLayerViolation/Domain/TransitiveLayerViolation.Domain.csproj">
+            <Build Project="false" />
+        </Project>
+        <Project Path="tests/Fixtures/TransitiveLayerViolation/Infrastructure/TransitiveLayerViolation.Infrastructure.csproj">
+            <Build Project="false" />
+        </Project>
+    </Folder>
 </Solution>
