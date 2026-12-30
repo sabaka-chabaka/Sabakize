@@ -1,6 +1,6 @@
 namespace Sabakize.Loading;
 
-public static class SolutionLocator
+internal static class SolutionLocator
 {
     public static string Locate(string? path, string currentDirectory) =>
         path is null
