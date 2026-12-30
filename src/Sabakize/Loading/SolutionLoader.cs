@@ -3,7 +3,7 @@ using Microsoft.CodeAnalysis.MSBuild;
 
 namespace Sabakize.Loading;
 
-internal sealed class SolutionLoader
+internal sealed class SolutionLoader : IDisposable
 {
     readonly MSBuildWorkspace _workspace = MSBuildWorkspace.Create();
     readonly List<string> _errors = [];
