@@ -1,4 +1,9 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <OutputType>Exe</OutputType>
+        <UseMicrosoftTestingPlatformRunner>true</UseMicrosoftTestingPlatformRunner>
+    </PropertyGroup>
+    
     <ItemGroup>
         <Content Include="xunit.runner.json" CopyToOutputDirectory="IfDifferent"/>
     </ItemGroup>
