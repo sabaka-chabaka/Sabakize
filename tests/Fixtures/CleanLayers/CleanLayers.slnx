@@ -1,4 +1,4 @@
 <Solution>
-    <Project Path="Domain/Domain.csproj" />
-    <Project Path="Infrastructure/Infrastructure.csproj" />
+    <Project Path="Domain/CleanLayers.Domain.csproj" />
+    <Project Path="Infrastructure/CleanLayers.Infrastructure.csproj" />
 </Solution>

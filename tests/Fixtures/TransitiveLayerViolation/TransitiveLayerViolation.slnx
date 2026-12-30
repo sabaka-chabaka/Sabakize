@@ -1,2 +1,5 @@
 <Solution>
+    <Project Path="Common/TransitiveLayerViolation.Common.csproj" />
+    <Project Path="Domain/TransitiveLayerViolation.Domain.csproj" />
+    <Project Path="Infrastructure/TransitiveLayerViolation.Infrastructure.csproj" />
 </Solution>
