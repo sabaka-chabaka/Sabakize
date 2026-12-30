@@ -1,4 +1,5 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
+    
     <PropertyGroup>
         <OutputType>Exe</OutputType>
         <UseMicrosoftTestingPlatformRunner>true</UseMicrosoftTestingPlatformRunner>
@@ -15,8 +16,14 @@
     <ItemGroup>
         <Using Include="Xunit"/>
     </ItemGroup>
+    
     <ItemGroup>
       <ProjectReference Include="..\..\src\Sabakize\Sabakize.csproj" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <AssemblyMetadata Include="FixturesDir"
+                          Value="$(MSBuildProjectDirectory)/../Fixtures" />
     </ItemGroup>
 
 </Project>
