@@ -1,5 +1,8 @@
 <Solution>
-    <Folder Name="/src/" />
+    <Folder Name="/src/">
+        <Project Path="src/Sabakize/Sabakize.csproj" />
+    </Folder>
     <Folder Name="/tests/">
+        <Project Path="tests/Sabakize.Tests/Sabakize.Tests.csproj" />
     </Folder>
 </Solution>
