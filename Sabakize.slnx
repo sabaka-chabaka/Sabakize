@@ -1,1 +1,6 @@
-<Solution />
+<Solution>
+    <Folder Name="/src/">
+    </Folder>
+    <Folder Name="/tests/">
+    </Folder>
+</Solution>
